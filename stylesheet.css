@@ -1,0 +1,493 @@
+h1 {
+    font-family: Barrio;
+    text-align: center;
+    color: #ffdf9b;
+    font-size: 60px;
+    padding-top: 20px;
+    padding-bottom: 0%;
+
+}
+
+#wrapper {
+    background-color: rgb(119, 0, 159);
+    margin-left: 20%;
+    width: 65%;
+    height: 165%;
+    border-radius: 10px;
+}
+
+body {
+    background-image: url(Website\ images/arcade_carpet_pattern.png);
+    cursor: url('Cursors/cursor.cur'), auto;
+}
+
+a:hover {
+    cursor: url('Cursors/clicker.cur'), auto;
+}
+
+
+#Menu img {
+    max-width: 60px;
+    max-height: 60px;
+    padding-left: 5%;
+    padding-right: 5%;
+}
+
+#Menu {
+    background-color: rgb(86, 0, 114);
+    padding-left: 22%;
+    height: 60px;
+
+}
+
+ul {
+    list-style-type: none;
+}
+
+#Menu li {
+    display: inline;
+    line-height: 60px;
+}
+
+.Menu:hover {
+    background-color: rgb(8, 0, 114);
+}
+
+/* This part was actually quite tricky for me to get properly. I originally tried li a:hover, 
+#menu a:hover, .menu a:hover, and ul a:hover before me and Mr. Chastkavich figured out this one together. */
+
+p {
+    color: #ffdf9b;
+    padding: 18px;
+    font-size: 20px;
+    font-family: Funnel Display;
+} 
+   .indeximage {
+        float: right;
+        height: 200px;
+        width: 350px;
+        padding: 10px;
+    }
+
+#alhead {
+    margin-left: 37%;
+    padding-top: 20px;
+    padding-bottom: 0%;
+}
+
+.alhead {
+    display: inline-block;
+    padding: 0%;
+}
+
+.record {
+    display: inline;
+    width: 60px;
+    height: 60px;
+    animation-name: spin;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    padding: 0%;
+    filter: sepia(10%);
+}
+
+#tourhead {
+    margin-left: 38%;
+    padding-top: 20px;
+    padding-bottom: 0%;
+}
+
+.tourhead {
+    display: inline-block;
+    padding: 0%;
+}
+
+.ticket {
+    display: inline;
+    width: 60px;
+    height: 60px;
+    animation-name: dance;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    padding: 0%;
+}
+
+#galhead {
+    margin-left: 35%;
+    padding-top: 20px;
+    padding-bottom: 0%;
+}
+
+.galhead {
+    display: inline-block;
+    padding: 0%;
+}
+
+.camera {
+    display: inline;
+    width: 60px;
+    height: 60px;
+    animation-name: dance;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    padding: 0%;
+}
+
+#indexhead {
+    margin-left: 34%;
+    padding-top: 20px;
+    padding-bottom: 0%;
+}
+
+.indexhead {
+    display: inline-block;
+    padding: 0%;
+}
+
+.mic {
+    display: inline;
+    width: 60px;
+    height: 60px;
+    animation-name: dance;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    padding: 0%;
+}
+
+#albums img {
+    width: 150px;
+    height: 150px;
+}
+
+.EIAL {
+    float: left;
+    padding: 10px;
+    padding-bottom: 0px;
+}
+
+.SI {
+    float: right;
+    padding: 10px;
+}
+
+.TNA {
+    float: left;
+    padding: 10px;
+}
+
+.ICIMI {
+    float: right;
+    padding: 10px;
+}
+
+.alinfo {
+    display: block;
+    padding-top: 0px;
+    padding-bottom: 1px;
+}
+
+ol {
+    list-style-type: circle;
+    color: #ffdf9b;
+    font-size: 20px;
+    font-family: Funnel Display;
+}
+
+#button a {
+    background-color: rgb(86, 0, 114);
+    padding: 10px;
+    color: #ffdf9b;
+    font-size: 20px;
+    font-family: Funnel Display;
+    text-decoration: none;
+    border-radius: 12px;
+    margin-left: 17%;
+    margin-top: 10%;
+    transition-duration: 0.5s;
+}
+
+#button a:hover {
+    color: #c9a559;
+    background-color: rgb(8, 0, 114);
+    cursor: url('Cursors/clicker.cur'), auto;
+}
+
+.tour {
+    margin-top: 5%;
+}
+
+#button2 a {
+    padding: 10px;
+    font-size: 20px;
+    font-family: Funnel Display;
+    text-decoration: none;
+    border-radius: 12px;
+    transition-duration: 0.5s;
+}
+
+#button2 a:hover {
+    cursor: url('Cursors/clicker.cur'), auto;
+}
+
+.EIALbutton {
+    color: black;
+    background-color: white;
+}
+
+.EIALbutton:hover {
+    color: white;
+    background-color: black;
+}
+
+.SIbutton {
+    color: rgb(255, 76, 45);
+    background-color: rgb(37, 0, 71);
+    margin-left: 60%;
+    margin-top: 0px;
+
+}
+
+.SIbutton:hover {
+    color: rgb(37, 0, 71);
+    background-color: rgb(255, 76, 45);
+}
+
+.TNAbutton {
+    color: rgb(250, 234, 255);
+    background-color: rgb(10, 5, 88);
+    margin-top: 0px;
+
+}
+
+.TNAbutton:hover {
+    color: rgb(10, 5, 88);
+    background-color: rgb(250, 234, 255);
+}
+
+.ICIMIbutton {
+    color: rgb(255, 161, 10);
+    background-color: rgb(0, 0, 0);
+    margin-top: 0px;
+    margin-left: 60%;
+
+}
+
+.ICIMIbutton:hover {
+    color: rgb(0, 0, 0);
+    background-color: rgb(255, 161, 10);
+}
+
+/* The album buttons have both a div (button2) and a class (ALBUMbutton) so I can manually change the colours while having the 
+shape and style of the button stay consistant. */
+
+
+
+#gallery img {
+    height: 200px;
+    width: 200px;
+    padding: 1%;
+
+}
+
+#gallery {
+    margin-left: 13%;
+}
+
+#reference a {
+    color: #ffdf9b;
+}
+
+#reference a:hover {
+    color: #c9a559;
+}
+
+#footer {
+    display: block;
+    background-color: rgb(86, 0, 114);
+}
+.reflink {
+    margin-left: 46%;
+}
+
+@keyframes spin {
+    0% {
+        rotate: 0deg;
+    }
+
+    25% {
+        rotate: 90deg;
+    }
+
+    50% {
+        rotate: 180deg;
+    }
+
+    75% {
+        rotate: 270deg;
+    }
+
+    100% {
+        rotate: 360deg;
+    }
+}
+
+@keyframes dance {
+    0% {
+        rotate: 0deg;
+    }
+
+    25% {
+        rotate: 20deg;
+    }
+
+    50% {
+        rotate: 0deg;
+    }
+
+    75% {
+        rotate: 20deg;
+    }
+
+    100% {
+        rotate: 0deg;
+    }
+}
+
+@media screen and (min-width: 0px) and (max-width: 1287px) {
+    #wrapper {
+        height: auto;
+    }
+}
+
+/* This media query makes it so the text stays within the wrapper because this was right about where it started to leave */
+
+@media screen and (min-width: 0px) and (max-width: 1064px) {
+
+
+    #Menu {
+        background-color: rgb(86, 0, 114);
+        height: auto;
+
+
+    }
+
+    #Menu img {
+        max-width: 45px;
+        max-height: 45px;
+        margin-left: 10%;
+    }
+
+    ul {
+        list-style-type: none;
+    }
+
+    #Menu li {
+        display: block;
+        line-height: 150px;
+    }
+
+    .Menu:hover {
+        background-color: rgb(8, 0, 114);
+    }
+
+    #wrapper {
+        height: auto;
+        width: 100%;
+        margin: 0px;
+    }
+
+    p {
+        font-size: 15px;
+    }
+
+    h1 {
+        font-size: 50px;
+    }
+
+   .indeximage {
+        float: right;
+        height: 100px;
+        width: 175px;
+        padding: 10px;
+    }
+
+
+    #albums img {
+        width: 100px;
+        height: 100px;
+    }
+
+    li {
+        font-size: 15px;
+    }
+
+    #button a {
+        padding: 10px;
+        font-size: 15px;
+        border-radius: 12px; 
+        margin-top: 10%;
+    }
+
+    #button2 a {
+        padding: 10px;
+        font-size: 15px;
+        border-radius: 12px;
+        margin-left: 8%;
+        margin-top: 10%;
+    }
+
+    #gallery img {
+        height: 150px;
+        width: 150px;
+        padding: 1%;
+    }
+
+    #alhead {
+    margin-left: 20%;
+    padding-top: 0px;
+    padding-bottom: 0%;
+}
+
+
+.record {
+    width: 35px;
+    height: 35px;
+}
+
+#tourhead {
+    margin-left: 20%;
+    padding-top: 0px;
+    padding-bottom: 0%;
+}
+
+.ticket {
+    width: 35px;
+    height: 35px;
+}
+
+#galhead {
+    margin-left: 20%;
+    padding-top: 0px;
+    padding-bottom: 0%;
+}
+
+.camera {
+    width: 35px;
+    height: 35px;
+}
+
+#indexhead {
+    margin-left: 20%;
+    padding-top: 0px;
+    padding-bottom: 0%;
+}
+
+.mic {
+    width: 35px;
+    height: 35px;
+}
+}
+
+/* These media queries change the menu from horizontal to vertical when you shrink the browser and make the wrapper take up the whole page to save space. 
+They also change the font size for both the headers and body text, shrinks the buttons, changes the size of the images in the albums and gallery pages, change the size of the images in
+the menu*/
